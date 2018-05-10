@@ -9,3 +9,5 @@ Each week:
 ## Facebook development
 
 https://stackoverflow.com/questions/27336281/posting-to-facebook-from-json-on-google-apps-script
+
+https://developers.facebook.com/apps/365839043937750/settings/basic/
