@@ -10,3 +10,7 @@
 
 ## If arrows land low left
 - Probably dropping your bow arm. You might be able to correct this with a better (but not violent) forward push.
+
+## Todo
+- follow through on *both* sides (bow arm and string arm)
+- draw and xfer above target, then expand downward?
