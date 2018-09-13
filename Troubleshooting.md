@@ -12,5 +12,28 @@
 - Probably dropping your bow arm. You might be able to correct this with a better (but not violent) forward push.
 
 ## Todo
-- follow through on *both* sides (bow arm and string arm)
+
 - draw and xfer above target, then expand downward?
+- tuck that elbow behind my head
+- follow through on *both* sides (bow arm and string arm)
+
+## Shot cycle
+
+1. feet
+1. hips
+1. knock an arrow
+1. string walk, hook
+1. set bow hand
+1. raise the bow
+1. relax bow hand and ensure pressure is on heel of hand
+1. aim (pre-aim)
+1. draw
+1. anchor, transfer, hold
+1. aim (pre-aim 2)
+1. expand: pull elbow back behind my head
+1. aim with kiss point between arrow and rest. tip of arrow may circle, should come to rest on target in less than one second
+1. release
+    - hand should relax; don't open hand
+    - expansion should still be exerting pull on bow arm
+    - bow hand should push forward gently; remember pressure on *both* sides (bow and string); remember that the grip should press into the heel of the bow hand
+1. did follow-through take place (on *both* sides)?
