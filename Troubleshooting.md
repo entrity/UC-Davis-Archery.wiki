@@ -13,6 +13,7 @@
 
 ## Todo
 
+* *press grip with heel of hand, more on the outside of the thumb than on the center*
 - draw and xfer above target, then expand downward?
 - tuck that elbow behind my head
 - follow through on *both* sides (bow arm and string arm)
