@@ -24,7 +24,7 @@
 1. hips
 1. knock an arrow
 1. string walk, hook
-1. set bow hand
+1. set bow hand: press heal of thumb (more outside of thumb than along centre line) against grip, high on the grip
 1. raise the bow
 1. relax bow hand and ensure pressure is on heel of hand
 1. aim (pre-aim)
