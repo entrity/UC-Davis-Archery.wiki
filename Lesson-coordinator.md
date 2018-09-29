@@ -10,7 +10,8 @@
 On the official UC Davis google account (ucdaggiearchery@gmail.com), add some google-app scripts (from this repository).
 
 1. Go to scripts.google.com and copy the scripts from this repo into a project on google scripts.
-2. Create time-based triggers for each of the functions that have "cronjob" in the function name.
+1. Create a spreadsheet in Google Sheets. This will hold your saved logs. Get the id of this sheet and copy it into the LOGFILE_ID variable in the Google scripts.
+1. Create time-based triggers for each of the functions that have "cronjob" in the function name.
     1. On Monday morning, the scripts should create a new sign up form for all scheduled lessons in the next seven days. 
     1. On Wednesday morning, the scripts should send an email to our mailing list, notifying them of the sign-up form. 
     1. On Friday evening, the scripts should close the sign-up form. 
