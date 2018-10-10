@@ -31,9 +31,9 @@ automatically trigger the 3 sets of tasks which are listed above. To create a tr
     1. how early the archer signed up for the lesson (nothing after this criterion is likely to actually come into play)
     1. whether the archer is a paid member
 
-We make use of the UC Davis `SYMPA` server. See [[#SYMPA]].
+We make use of the UC Davis `SYMPA` server. See [SYMPA](#SYMPA).
 
-## SYMPA 
+## SYMPA
 
 We are using the mailing list service ("sympa") provide by UC Davis. Go to [[http://lists.ucdavis.edu]] to find it. Our list is named `archery-club`.
 
