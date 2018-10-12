@@ -15,7 +15,7 @@ These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date lis
 
 ### How to set up a new Google Script Project
 
-We should not need to redo this, but if for some reason our project gets deleted...
+You should not need to redo this after it is set up once.
 
 Go to http://script.google.com. Click to create a new project. Copy the `.js` files from the GoogleAppScript directory of this repository into the Google Project. (Copy and paste may be the easiest way for you to do this. [`clasp`](https://github.com/google/clasp) is easier if you're a programmer, though.)
 
