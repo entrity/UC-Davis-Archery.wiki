@@ -1,5 +1,3 @@
-## Google apps-script
-
 Using the official UC Davis google account (ucdaggiearchery@gmail.com), we have created a project named "Weekly Lessons" at https://script.google.com. The purpose of this project is to handle the following weekly tasks:
 
 1. At the start of the week:
@@ -53,17 +51,3 @@ We are actually running through the network backward because I favoured a semant
     - have the corresponding bow needs
     - are interested in attending the session which is represented by the upstream `Session` node.
 - The `Archer` nodes connect to the sink with edges whose capacity matches the number of sessions which they hope to attend. (This is an item on the Google Form because an archer may mark an availability for two sessions but in fact wish to attend no more than one because of other obligations.)
-
-## SYMPA
-
-We are using the mailing list service ("sympa") provide by UC Davis. Go to [[http://lists.ucdavis.edu]] to find it. Our list is named `archery-club`.
-
-(The automated mailer tasks provided in our Google Script do not require the use of a mailing list service; but the G Suite Mail service does limit the number of auotomated emails that it will send per day, so this is a good fit for us.)
-
-Prospective subscribers can subscribe to this list by going to [[http://lists.ucdavis.edu]], searching for "archery," clicking on the only search result, the clicking "Subscribe."
-
-Use of this service allows recipients to unsubscribe themselves. 
-
-To send an email to the list recipients, use ucdaggiearchery@gmail.com (or any email account listed as an owner of the sympa list) to send an email to the sympa list (archery-club@ucdavis.edu). It will be routed to all of the email list subscribers. 
-
-If you sign in with the official google account (or any owner credentials), you can administer the list. 
