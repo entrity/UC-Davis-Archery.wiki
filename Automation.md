@@ -24,7 +24,7 @@ automatically trigger the 3 sets of tasks which are listed above. To create a tr
 
 You *also* must run each of these functions manually once because the Google Script platform needs to ask you for permission to access several G Suite service scopes (such as Mail and Sheets). To run a function manually, use the toolbar in the Google Script editor (in your browser).
 
-### Assign archers to shooting sessions, based on their form answers
+### Assigning archers to shooting sessions, based on their form answers
 
 1. Archers are sorted based on the time at which they submitted the signup form.
 1. They are all assigned to the session which they marked as MOST desirable for them, provided that resources (space and bows) are available to accommodate them. If resources are insufficient for a given archer to get his preferred session, he is skipped, but he will get priority later in this algorithm.
