@@ -11,7 +11,7 @@ Using the official UC Davis google account (ucdaggiearchery@gmail.com), we have 
     - Assign archers to shooting sessions, based on their form answers.
     - Send emails to archers to notify them of their session assignments.
 
-These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date listed in the `ScheduledLessons.gs`. This file needs to be updated by a human (manually).
+These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date listed in the `Schedule.gs`. This file needs to be updated by a human (manually).
 
 ### How to set up a new Google Script Project
 
