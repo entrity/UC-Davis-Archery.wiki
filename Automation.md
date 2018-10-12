@@ -11,7 +11,7 @@ Using the official UC Davis google account (ucdaggiearchery@gmail.com), we have 
     - Assign archers to shooting sessions, based on their form answers.
     - Send emails to archers to notify them of their session assignments.
 
-These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date listed in the `ScheduledLessons.gs`. This needs to be updated by a human (manually).
+These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date listed in the `ScheduledLessons.gs`. This file needs to be updated by a human (manually).
 
 ### How to set up a new Google Script Project
 
@@ -21,6 +21,8 @@ Go to http://script.google.com. Click to create a new project. Copy the `.js` fi
 
 The functions in `Main.js` whose names begin with `cronJob` should have time-based triggers set up for them to 
 automatically trigger the 3 sets of tasks which are listed above. To create a trigger, use the menu: Edit > Current project's triggers.
+
+You *also* must run each of these functions manually once because the Google Script platform needs to ask you for permission to access several G Suite service scopes (such as Mail and Sheets). To run a function manually, use the toolbar in the Google Script editor (in your browser).
 
 ### Assign archers to shooting sessions, based on their form answers
 
