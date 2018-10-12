@@ -1,4 +1,4 @@
-Using the official UC Davis google account (ucdaggiearchery@gmail.com), we have created a project named "Weekly Lessons" at https://script.google.com. The purpose of this project is to handle the following weekly tasks:
+Using the official UC Davis google account (ucdaggiearchery@gmail.com), we have created a project named "Weekly Lessons" at https://script.google.com. The purpose of this project is to automate the following weekly tasks, *in particular, assigning club members to club bows and openings on the shooting line*, which could take hours to do optimally by hand:
 
 1. At the start of the week:
     - Create a Google Form for signups for all of the coming week's lessons.
