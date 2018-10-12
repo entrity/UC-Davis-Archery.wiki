@@ -17,7 +17,7 @@ These tasks infer the existence of 2 sessions (9:15 and 11:15) for each date lis
 
 You should not need to redo this after it is set up once.
 
-Go to http://script.google.com. Click to create a new project. Copy the `.js` files from the GoogleAppScript directory of this repository into the Google Project. (Copy and paste may be the easiest way for you to do this. [`clasp`](https://github.com/google/clasp) is easier if you're a programmer, though.)
+Go to http://script.google.com. Click to create a new project. Copy the `.js` files from the [GoogleAppScript directory of this repository](https://github.com/entrity/UC-Davis-Archery/tree/master/GoogleAppScript) into the Google Project. (Copy and paste may be the easiest way for you to do this. [`clasp`](https://github.com/google/clasp) is easier if you're a programmer, though.)
 
 The functions in `Main.js` whose names begin with `cronJob` should have time-based triggers set up for them to 
 automatically trigger the 3 sets of tasks which are listed above. To create a trigger, use the menu: Edit > Current project's triggers.
