@@ -1,11 +1,11 @@
 ## Lesson Coordinator duties
 
 - Weekly lesson signups
-    - Post signup form (see [[Automation]])
-    - Email a link for the signup form to the club mailing list (see [[Automation]])
+    - Post signup form (see [[Google apps script]])
+    - Email a link for the signup form to the club mailing list (see [[Google apps script]] and [[Mailing List]])
     - Post a link for the signup form on the Facebook group
     - Close signup form at the end of the week
-    - Assign archers from signup form to lesson sessions. Notify them of their assignments. (see [[Automation]])
+    - Assign archers from signup form to lesson sessions. Notify them of their assignments. (see [[Google apps script]])
 - During lessons
     - Oversee (or delegate) check-in at the start of lessons
     - Lead stretches
