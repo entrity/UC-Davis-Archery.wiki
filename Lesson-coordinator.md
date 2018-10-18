@@ -6,12 +6,27 @@
     - Post a link for the signup form on the Facebook group
     - Close signup form at the end of the week
     - Assign archers from signup form to lesson sessions. Notify them of their assignments. (see [[Google apps script]])
+    - Check who has not yet completed B2H.
+        - If they have never attended a lesson, they can sign a temporary waiver which is good for 2 weeks.
+        - If it has been two weeks since their first lesson, remind them that they need to complete B2H.
 - During lessons
     - Oversee (or delegate) check-in at the start of lessons
     - Lead stretches
     - Give instructions on whistle commands, safety, shot cycle, and pulling arrows
     - Give whistle commands
 
-## Facebook post
+### B2H
+
+B2H is a liability thing for school Sports Club.
+
+To check who has completed B2H if you are an officer (in the eyes of school Sports Club):
+
+1. Go to https://myrecreation.ucdavis.edu/store/index.aspx?view=activity&Unit=60
+1. Click *Login*, then login as a UC Davis student.
+1. Click *My Profile*
+1. Click *My Activities*
+1. Click *[roster](https://myrecreation.ucdavis.edu/Users/Roster.aspx?isi=41390)* for the current year
+
+### Facebook post
 
 On Monday, schedule a Facebook post in the UC Davis Archery Club group to give people a link to the sign up form. The body of the post can be obtained my manually running the pertinent function in the google app scripts. (View the log of the script to get the text for the post.)
