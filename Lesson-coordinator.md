@@ -30,3 +30,6 @@ To check who has completed B2H if you are an officer (in the eyes of school Spor
 ### Facebook post
 
 On Monday, schedule a Facebook post in the UC Davis Archery Club group to give people a link to the sign up form. The body of the post can be obtained my manually running the pertinent function in the google app scripts. (View the log of the script to get the text for the post.)
+
+Signed in to google as ucdaggiearchery, GET https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=fbsignup
+
