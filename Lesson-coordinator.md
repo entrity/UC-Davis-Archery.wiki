@@ -6,8 +6,8 @@
     - Post a link for the signup form on the Facebook group
     - Close signup form at the end of the week
     - Assign archers from signup form to lesson sessions.
-    - Notify them of their assignments. [WebApp: roster `mutt` cmd](https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=rostermutt
-) (see [[Google apps script]])
+    - Notify them of their assignments. ([WebApp: roster `mutt`](https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=rostermutt
+)) (see [[Google apps script]])
     - Check who has not yet completed B2H.
         - If they have never attended a lesson, they can sign a temporary waiver which is good for 2 weeks.
         - If it has been two weeks since their first lesson, remind them that they need to complete B2H.
