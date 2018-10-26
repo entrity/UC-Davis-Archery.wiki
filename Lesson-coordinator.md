@@ -5,7 +5,9 @@
     - Email a link for the signup form to the club mailing list (see [[Google apps script]] and [[Mailing List]])
     - Post a link for the signup form on the Facebook group
     - Close signup form at the end of the week
-    - Assign archers from signup form to lesson sessions. Notify them of their assignments. (see [[Google apps script]])
+    - Assign archers from signup form to lesson sessions.
+    - Notify them of their assignments. [WebApp: roster `mutt` cmd](https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=rostermutt
+) (see [[Google apps script]])
     - Check who has not yet completed B2H.
         - If they have never attended a lesson, they can sign a temporary waiver which is good for 2 weeks.
         - If it has been two weeks since their first lesson, remind them that they need to complete B2H.
@@ -31,5 +33,4 @@ To check who has completed B2H if you are an officer (in the eyes of school Spor
 
 On Monday, schedule a Facebook post in the UC Davis Archery Club group to give people a link to the sign up form. The body of the post can be obtained my manually running the pertinent function in the google app scripts. (View the log of the script to get the text for the post.)
 
-Signed in to google as ucdaggiearchery, GET https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=fbsignup
-
+Signed in to google as ucdaggiearchery, GET [WebApp: FB post](https://script.google.com/macros/s/AKfycbxhQLVAluFQDwlqH5F_JCgcsSQAP5MXgWwnZLm0ZiyiFhf6ta0/exec?j=fbsignup)
