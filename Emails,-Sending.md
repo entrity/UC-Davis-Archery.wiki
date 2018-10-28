@@ -6,7 +6,7 @@ For management and use of the mailing list, see [[Mailing List]].
 
 We have an outlook365 account, which we can use to send emails to arbitrary recipients. (We don't use the gmail account to do this in large numbers because gmail caps the number of outgoing emails at 100 per day.) 
 
-[Mutt](http://www.mutt.org/) is a good command-line email client for sending a lot of emails automatically. See the muttrc file further down.
+[Mutt](http://www.mutt.org/) is a good command-line email client for sending a lot of emails automatically. See the muttrc file further down. (For MacOS, `brew install mutt`. For .deb Linux, `apt install mutt`. For Windows, there are unofficial releases, but it's safer to compile from source.)
 
 ### Sending emails (BCC) to arbitrary recipients
 
