@@ -1,4 +1,5 @@
 ## If arrows land high right
+- Are you overexpanding? Try not expanding so far/hard.
 - Check for a stiff release. Relax your fingers instead of opening your hand.
 - If your bowstring swings inward and hits your arm, I suspect your push on your bow arm is too violent or your release is too stiff.
 - Better expansion on the bow arm may be necessary.
