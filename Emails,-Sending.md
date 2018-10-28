@@ -2,6 +2,10 @@
 
 For management and use of the mailing list, see [[Mailing List]].
 
+## gmail.com
+
+We have an ordinary gmail account for manually sending emails. This is our primary account and the one where we expect to receive emails.
+
 ## 365.ucdavis.edu
 
 We have an outlook365 account, which we can use to send emails to arbitrary recipients. (We don't use the gmail account to do this in large numbers because gmail caps the number of outgoing emails at 100 per day.) 
