@@ -4,7 +4,9 @@ For management and use of the mailing list, see [[Mailing List]].
 
 ## 365.ucdavis.edu
 
-We have an outlook365 account, which we can use to send emails to arbitrary recipients. (We don't use the gmail account to do this in large numbers because gmail caps the number of outgoing emails at 100 per day.) See the muttrc file further down.
+We have an outlook365 account, which we can use to send emails to arbitrary recipients. (We don't use the gmail account to do this in large numbers because gmail caps the number of outgoing emails at 100 per day.) 
+
+[Mutt](http://www.mutt.org/) is a good command-line email client for sending a lot of emails automatically. See the muttrc file further down.
 
 ### Sending emails (BCC) to arbitrary recipients
 
