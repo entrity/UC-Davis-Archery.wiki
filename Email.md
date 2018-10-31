@@ -2,6 +2,12 @@
 
 For management and use of the mailing list, see [[Mailing List]].
 
+## UCD 3rd-party email vendors
+
+"What third party email vendors are included in UC Davis' SPF record?"
+
+https://ucdavisit.service-now.com/servicehub/?id=ucd_kb_article&sysparm_article=KB0003088
+
 ## gmail.com
 
 We have an ordinary gmail account for manually sending emails. This is our primary account and the one where we expect to receive emails.
