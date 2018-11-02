@@ -26,3 +26,4 @@ You don't have to do the "Automated" tasks yourself. Cronjobs should be in place
     1. Review [the roster](https://docs.google.com/spreadsheets/d/11TvCpEpz-oK0Ag5ErLJ4s8z9SfRu1IGwieTq0eqbLgQ/edit#gid=1449152671) for errors
     1. Visit [webapp](https://script.google.com/macros/s/AKfycbxyl5Tj5IjWJrJeZa0pSUzTcDCU2V3hV-5ogoxtb_0/dev?j=rosterMutt) to generate roster emails. Copy the shell code and execute it to send the emails. (Need `mutt` and `365ucdavisrc`.)
     1. Visit [webapp](https://script.google.com/macros/s/AKfycbxyl5Tj5IjWJrJeZa0pSUzTcDCU2V3hV-5ogoxtb_0/dev?j=b2h) to generate B2H emails. Copy the shell code and execute it to send the emails. (Need `mutt` and `365ucdavisrc`.)
+    1. Print roster
