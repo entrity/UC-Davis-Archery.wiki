@@ -1,6 +1,6 @@
 ## Treasurer
 
-ucdarcherytreasurer@gmail.com
+ucdarcherytreasurer
 
 ## B2H
 https://myrecreation.ucdavis.edu/Users/Roster.aspx?isi=41390 \
